@@ -64,8 +64,45 @@ header {
 }
 
 .table td:first-child {
-    border-bottom: 1px solid black;
+    border-bottom: 2px solid black;
+    width:30%
 }
+
+/* Annita Sleep */
+.table tr:nth-child(3) td:first-child {
+    border-bottom-color: #9B6CC9;
+}
+
+/* grüüün_klamotten */
+.table tr:nth-child(4) td:first-child {
+    border-bottom-color: #71A26C;
+}
+
+.table td:nth-child(2) {
+    width: 40%;
+}
+
+.table td:nth-child(3) {
+    width: 10%;
+}
+.table td:nth-child(4) {
+    width: 5%;
+}
+.table td:nth-child(5) {
+    width: 3%;
+}
+
+.table td:nth-child(6) {
+    width: 13%;
+}
+
+.highlight{
+    text-decoration: none;
+    color:black;
+    background-color: yellow;
+}
+
+
 
 #flying-png {
     position: fixed;
@@ -79,4 +116,8 @@ header {
     z-index: 99999;
 
     will-change: transform;
+}
+
+#flying-png{
+    display:none
 }
